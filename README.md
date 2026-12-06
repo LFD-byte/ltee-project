@@ -9,7 +9,7 @@ Built as the example project of the Reproducible and Open Science lessons.
 The analysis steps follow the Data Carpentry lesson *Wrangling
 Genomics* (CC BY 4.0).
 
-Author: Huifa Li (ORCID [0000-0002-1825-0097](https://orcid.org/0000-0002-1825-0097))
+Author: Huifa Li (ORCID [0009-0009-5806-385X](https://orcid.org/0009-0009-5806-385X))
 
 ## Publication
 
@@ -23,7 +23,7 @@ connection. Linux or macOS (on Windows use WSL2: `bwa`, `samtools` and
 `bcftools` have no Windows builds). No other installation is needed.
 
 ```bash
-git clone https://github.com/ada-lovelace/ltee-project.git
+git clone https://github.com/LFD-byte/ltee-project.git
 cd ltee-project
 pixi run reproduce
 ```

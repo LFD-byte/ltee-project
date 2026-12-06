@@ -32,3 +32,7 @@ reports/*_files/
 __pycache__/
 .DS_Store
 Thumbs.db
+.fuse_hidden*
+
+# Graphviz sources of the workflow diagrams (the .svg is committed)
+docs/*.dot

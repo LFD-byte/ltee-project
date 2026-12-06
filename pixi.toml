@@ -6,7 +6,7 @@ description = "Variant calling on LTEE E. coli samples"
 authors = ["Huifa Li <huifa.li@mbzuai.ac.ae>"]
 channels = ["conda-forge", "bioconda"]
 platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
-version = "0.1.0"
+version = "1.0.1"
 
 [dependencies]
 python = "3.13.*"
