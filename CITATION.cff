@@ -9,6 +9,7 @@ authors:
     email: "huifa.li@mbzuai.ac.ae"
     orcid: "https://orcid.org/0009-0009-5806-385X"
 repository-code: "https://github.com/LFD-byte/ltee-project"
+doi: 10.5281/zenodo.24900407
 license: MIT
 version: 1.0.1
 date-released: "2026-12-06"

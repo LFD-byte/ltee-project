@@ -1,5 +1,7 @@
 # LTEE variant calling
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24900407.svg)](https://doi.org/10.5281/zenodo.24900407)
+
 Variant calling on three *E. coli* clones from population Ara-3 of Richard
 Lenski's Long-Term Evolution Experiment (LTEE), frozen at 5,000, 15,000 and
 50,000 generations. Question: how many mutations accumulated, and is the
